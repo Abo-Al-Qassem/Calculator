@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+.calculator {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  width: 340px;
+  padding: 25px;
+}
+.calculator .display {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 20px;
+  background-color: #222;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  border-radius: 12px;
+}
+.calculator .buttons {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.calculator .buttons button {
+  height: 60px;
+  border: none;
+  border-radius: 8px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background-color 0.3s,
+    transform 0.2s;
+  user-select: none;
+}
+.calculator .buttons .number {
+  background-color: #f1f1f1;
+}
+.calculator .buttons .number:hover {
+  background-color: #e5e5e5;
+}
+.calculator .buttons .operator {
+  background-color: #f59e0b;
+  color: #fff;
+}
+.calculator .buttons .operator:hover {
+  background-color: #d97706;
+}
+.calculator .buttons .clear {
+  background-color: #ef4444;
+  color: #fff;
+}
+.calculator .buttons .clear:hover {
+  background-color: #dc2626;
+}
+.calculator .buttons .delete {
+  background-color: #6b7280;
+  color: #fff;
+}
+.calculator .buttons .delete:hover {
+  background-color: #4b5563;
+}
+.calculator .buttons .equal {
+  background-color: #22c55e;
+  color: #fff;
+}
+.calculator .buttons .equal:hover {
+  background-color: #16a34a;
+}
+.calculator .buttons button:active {
+  transform: scale(0.95);
+}
+.calculator .buttons .zero {
+  grid-column: span 2;
+}
+.calculator .buttons .decimal {
+  background-color: #f1f1f1;
+}
+.calculator .buttons .decimal:hover {
+  background-color: #e5e5e5;
+}
