@@ -99,3 +99,22 @@ body {
 .calculator .buttons .decimal:hover {
   background-color: #e5e5e5;
 }
+@media (max-width: 576px) {
+  .calculator {
+    width: 100%;
+    max-width: 340px;
+    padding: 20px;
+  }
+  .calculator .display {
+    height: 60px;
+    font-size: 32px;
+    padding: 0 15px;
+  }
+  .calculator .buttons {
+    gap: 10px;
+  }
+  .calculator .buttons button {
+    height: 55px;
+    font-size: 20px;
+  }
+}
